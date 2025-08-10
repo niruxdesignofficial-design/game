@@ -1,0 +1,12 @@
+{
+  "name": "solshot-game",
+  "version": "1.0.0",
+  "description": "SolShot 2D multiplayer shooting game",
+  "scripts": {
+    "start": "cd game && node server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "socket.io": "^2.3.0"
+  }
+} 
